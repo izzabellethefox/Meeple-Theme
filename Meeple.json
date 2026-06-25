@@ -1,0 +1,44 @@
+{
+    "manifest": {
+        "author": "izzythesillyfox",
+        "name": "Meeple",
+        "version": "1.0.1",
+        "updater": "https:\/\/raw.githubusercontent.com\/izzabellethefox\/Meep-Theme\/refs\/heads\/main\/Meeple.json"
+    },
+    "background": {
+        "blur_radius": 2,
+        "url": "https:\/\/raw.githubusercontent.com\/izzabellethefox\/Meeple-Theme-Sounds\/main\/mebl.png",
+        "overlay_alpha": 225
+    },
+    "fonts": {
+        "*": "https:\/\/raw.githubusercontent.com\/google\/fonts\/main\/ofl\/lilitaone\/LilitaOne-Regular.ttf"
+    },
+    "simple_colors": {
+        "accent": -4390827,
+        "background": -452984832,
+        "background_secondary": -450221526,
+        "mention_highlight": -1757673661,
+        "active_channel": -15959081,
+        "statusbar": -26090,
+        "input_background": -1740896445,
+        "blocked_bg": -16777216
+    },
+    "colors": {},
+    "drawable_tints": {},
+    "raws": {
+        "user_moved": "https:\/\/raw.githubusercontent.com\/izzabellethefox\/Meeple-Theme-Sounds\/main\/dice.ogg",
+        "call_calling": "https:\/\/raw.githubusercontent.com\/izzabellethefox\/Meeple-Theme-Sounds\/main\/brawltone.ogg",
+        "call_ringing": "https:\/\/raw.githubusercontent.com\/izzabellethefox\/Meeple-Theme-Sounds\/main\/brawltone.ogg",
+        "user_leave": "https:\/\/raw.githubusercontent.com\/izzabellethefox\/Meeple-Theme-Sounds\/main\/meepleave.ogg",
+        "user_join": "https:\/\/raw.githubusercontent.com\/izzabellethefox\/Meeple-Theme-Sounds\/main\/meepjoin.ogg",
+        "deafen": "https:\/\/raw.githubusercontent.com\/izzabellethefox\/Meeple-Theme-Sounds\/main\/meepquiet.ogg",
+        "mute": "https:\/\/raw.githubusercontent.com\/izzabellethefox\/Meeple-Theme-Sounds\/main\/meepmute.ogg",
+        "undeafen": "https:\/\/raw.githubusercontent.com\/izzabellethefox\/Meeple-Theme-Sounds\/main\/meepunquiet.ogg",
+        "unmute": "https:\/\/raw.githubusercontent.com\/izzabellethefox\/Meeple-Theme-Sounds\/main\/meepunmute.ogg",
+        "stream_started": "https:\/\/raw.githubusercontent.com\/Henrylq\/Brawl-Stars-SFX\/master\/Shop\/buy_gems_01.ogg",
+        "reconnect": "https:\/\/raw.githubusercontent.com\/Henrylq\/Brawl-Stars-SFX\/master\/Currency\/brawl_coinflip_teamwinner_text_inout_01.ogg",
+        "stream_user_joined": "https:\/\/raw.githubusercontent.com\/Henrylq\/Brawl-Stars-SFX\/master\/Boxes\/get_coins_01.ogg",
+        "stream_user_left": "https:\/\/raw.githubusercontent.com\/Henrylq\/Brawl-Stars-SFX\/master\/Boxes\/stardrop_tap_01.ogg",
+        "stream_ended": "https:\/\/raw.githubusercontent.com\/Henrylq\/Brawl-Stars-SFX\/master\/Events\/Stranger%20Things\/vecna_teleport_trail_01.ogg"
+    }
+}
